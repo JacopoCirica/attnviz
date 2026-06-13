@@ -1,5 +1,7 @@
 # attnviz
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JacopoCirica/attnviz/blob/main/examples/colab_demo.ipynb)
+
 Interactive attention visualization for modern transformer LMs — Qwen3, Llama,
 Mistral, GPT-2, and anything else on the Hugging Face hub — inside Jupyter,
 Colab, or VS Code notebooks.
@@ -18,8 +20,14 @@ and sequence lengths BertViz predates:
 ## Install
 
 ```bash
+pip install git+https://github.com/JacopoCirica/attnviz.git
+# or, from a clone:
 pip install -e .
 ```
+
+Or try it in the browser: open
+[examples/colab_demo.ipynb](examples/colab_demo.ipynb) in Colab via the badge
+above (T4 GPU runtime recommended).
 
 ## Quick start
 
